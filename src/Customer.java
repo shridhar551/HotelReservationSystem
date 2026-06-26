@@ -1,0 +1,1 @@
+class Customer{String name;int room;Customer(String n,int r){name=n;room=r;}}

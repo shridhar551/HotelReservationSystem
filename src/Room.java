@@ -1,0 +1,1 @@
+class Room{int no;boolean booked;Room(int n){no=n;}}
